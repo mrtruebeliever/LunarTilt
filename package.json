@@ -1,0 +1,125 @@
+{
+  "name": "LunarTilt",
+  "author": "mrtruebeliever",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Lunar Tilt",
+    "uuid": "f8162ef7-cda1-4f27-b342-2f883894abd8",
+    "sdkVersion": "3",
+    "enableMultiJS": false,
+    "manifestVersion": 2,
+    "targetPlatforms": [
+      "emery",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        },
+        {
+          "type": "raw",
+          "name": "BG0",
+          "file": "images/bg0.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TEX0",
+          "file": "images/tex0.bin"
+        },
+        {
+          "type": "raw",
+          "name": "BG1",
+          "file": "images/bg1.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TEX1",
+          "file": "images/tex1.bin"
+        },
+        {
+          "type": "raw",
+          "name": "BG2",
+          "file": "images/bg2.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TEX2",
+          "file": "images/tex2.bin"
+        },
+        {
+          "type": "raw",
+          "name": "BG3",
+          "file": "images/bg3.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TEX3",
+          "file": "images/tex3.bin"
+        },
+        {
+          "type": "raw",
+          "name": "BG4",
+          "file": "images/bg4.bin"
+        },
+        {
+          "type": "raw",
+          "name": "TEX4",
+          "file": "images/tex4.bin"
+        },
+        {
+          "type": "bitmap",
+          "name": "SHIP0",
+          "file": "images/ship0.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "SHIP1",
+          "file": "images/ship1.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "SHIP2",
+          "file": "images/ship2.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "SHIP_S",
+          "file": "images/ship_s.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "THINGS",
+          "file": "images/things.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "THINGS_S",
+          "file": "images/things_s.png"
+        },
+        {
+          "type": "raw",
+          "name": "CARRIER",
+          "file": "images/carrier.bin"
+        },
+        {
+          "type": "raw",
+          "name": "LOGO",
+          "file": "images/logo.bin"
+        }
+      ]
+    }
+  }
+}

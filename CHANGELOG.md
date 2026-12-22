@@ -1,0 +1,8 @@
+# Changelog
+
+## 1.0.0
+
+- First version: 20 missions on the Moon, Mars, an ice moon, an asteroid and in caves, with one to
+  three stars each: landing, rescue, cargo on a cable, refuelling, wind, geysers, meteors, moving pads.
+- Endless game with random landscapes and a high score.
+- Tilt or buttons to turn, SELECT, DOWN or touch for the engine, UP for a short strong burn. Easy mode.
