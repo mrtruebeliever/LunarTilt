@@ -328,6 +328,7 @@ static void deinit(void) {
   touch_service_unsubscribe();
   app_focus_service_unsubscribe();
   accel_data_service_unsubscribe();
+  if (G.classic && G.score > g_save.high[g_save.easy]) g_save.high[g_save.easy] = G.score;   // stopped half-way
   save_store();
   glance_update();
   view_deinit();

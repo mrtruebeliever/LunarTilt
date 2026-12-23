@@ -276,7 +276,7 @@ static void draw_map(void) {
   ship_x += dx / 6; ship_y += (ty - ship_y) / 6;
   if (abs(dx) > 40) for (int k = 0; k < 3; k++) ell(ship_x / 16 - (dx > 0 ? 1 : -1) * (12 + k * 4), ship_y / 16 + 14 + k * 2, 3 - k, 3 - k, k ? AMBER : YELLOW);
   draw_lander(ship_x / 16, ship_y / 16 + sin_s(g_t * 900, 2), 256, clamp(dx * 14, -DEG(30), DEG(30)), 16 - clamp(abs(dx) / 12, 0, 16), 0);
-  int y = ROUND ? H * 80 / 100 : H * 84 / 100;
+  int y = ROUND ? H * 77 / 100 : H * 84 / 100;
   label(MISSION[G.mission].name, CX, y, 2, WHITE, YELLOW);
   int ax = ROUND ? CX : W - 11, off = g_t / 8 & 1;
   if (ROUND) { if (G.mission + 1 < N_MISSIONS) arrow_icon(ax, H - 22 + off, 2, CYAN); }

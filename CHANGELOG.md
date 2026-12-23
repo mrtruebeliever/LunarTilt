@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+
+- ENDLESS: your record now counts when the app closes half-way.
+- The name of a mission fits on the Pebble Round 2.
+
 ## 1.1.1
 
 - The sounds no longer click: the game now makes them itself instead of leaving the notes to the watch.
