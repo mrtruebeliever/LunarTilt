@@ -32,6 +32,7 @@ FEATURES
   burn.
 • Made for the Pebble Time 2; also runs on the Pebble Round 2, without sound.
 • Works offline, no phone app or account needed.
+• Under the name in the app menu: your stars, or your ENDLESS score once all missions are done.
 
 **Category:** Games
 **Icons:** store/icon-80.png, store/icon-144.png

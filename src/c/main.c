@@ -1,4 +1,5 @@
 #include "game.h"
+#include "glance.h"
 
 // ---------------------------------------------------------------------------
 // Lunar Tilt - a lander for the Pebble Time 2 (emery) and Pebble Round 2
@@ -302,6 +303,17 @@ static void init(void) {
   s_last = now_ms();
   s_timer = app_timer_register(TICK_MS, tick, NULL);
 }
+// The line under the name in the app menu.
+static void glance_update(void) {
+  char b[40] = "";
+  int stars = 0, left = 0;
+  for (int i = 0; i < N_MISSIONS; i++) { stars += g_save.star[g_save.easy][i]; left += !g_save.star[g_save.easy][i]; }
+  int32_t high = g_save.high[g_save.easy];
+  if (high && (!left || !stars)) snprintf(b, sizeof(b), "Endless: %ld", (long)high);
+  else if (stars) snprintf(b, sizeof(b), "%d/%d stars", stars, N_MISSIONS * 3);
+  glance_set(b);
+}
+
 static void deinit(void) {
   if (s_timer) app_timer_cancel(s_timer);
   snd_stop();
@@ -309,6 +321,7 @@ static void deinit(void) {
   app_focus_service_unsubscribe();
   accel_data_service_unsubscribe();
   save_store();
+  glance_update();
   view_deinit();
   layer_destroy(s_layer);
   window_destroy(s_window);

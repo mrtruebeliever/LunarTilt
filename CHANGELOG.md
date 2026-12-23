@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- Under the name in the app menu: your stars, or your ENDLESS score once all missions are done.
+
 ## 1.0.0
 
 - First version: 20 missions on the Moon, Mars, an ice moon, an asteroid and in caves, with one to
