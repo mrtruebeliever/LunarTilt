@@ -1,4 +1,5 @@
 #include "snd.h"
+#include "player.h"
 
 // Pitches stay at A4 (69) and up: a watch speaker barely moves air below
 // about 400 Hz. GAME_MUTE=1 pebble build never touches the speaker, for the
@@ -7,7 +8,7 @@
 uint8_t g_volume = 2;
 bool g_vibes = true;
 
-// speaker_play_tracks() can play several voices at once: see Keitje/src/c/snd.c.
+// player_play() can play several voices at once.
 
 #define SI SpeakerWaveformSine
 #define SQ SpeakerWaveformSquare
@@ -95,14 +96,12 @@ void sfx(Sfx s) {
   for (int i = 0; i < d->count; i++) len += d->n[i].duration_ms;
   s_until = now + len;
   s_level = d->level;
-  speaker_play_notes(notes, d->count, V[g_volume & 3]);
+  player_notes(notes, d->count, V[g_volume & 3], V[g_volume & 3], 1);
 }
 
 void snd_stop(void) {
   s_until = now_ms();
-#ifndef GAME_MUTE
-  speaker_stop();
-#endif
+  player_stop();
 }
 
 void buzz(int ms) {

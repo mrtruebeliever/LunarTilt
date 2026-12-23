@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+- The sounds no longer click: the game now makes them itself instead of leaving the notes to the watch.
+- A new sound is no longer left out while another one is playing.
+
 ## 1.1.0
 
 - Under the name in the app menu: your stars, or your ENDLESS score once all missions are done.
