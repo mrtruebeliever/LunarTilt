@@ -37,4 +37,4 @@ FEATURES
 **Category:** Games
 **Icons:** store/icon-80.png, store/icon-144.png
 **Screenshots:** store/screenshots/ (Round 2: store/screenshots/gabbro/)
-**Demo:** store/lunartilt-demo.gif
+**Demo:** store/emery_lunartilt-demo.gif
